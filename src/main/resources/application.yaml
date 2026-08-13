@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: demo-park-api
+
+  profiles:
+    active: dev
+
+  mvc:
+    locale-resolver: fixed
+    default-locale: pt_BR
